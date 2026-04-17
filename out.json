@@ -1,0 +1,36 @@
+{
+  "target": "127.0.0.1",
+  "resolved_ip": "127.0.0.1",
+  "scanned_at": "2026-04-17T11:12:39.376590+00:00",
+  "ports_scanned": [
+    8765
+  ],
+  "http_ports_checked": [
+    8765
+  ],
+  "open_ports": [
+    {
+      "port": 8765,
+      "state": "open",
+      "banner": null,
+      "http": {
+        "url": "http://127.0.0.1:8765",
+        "reachable": true,
+        "status_code": 200,
+        "server": "SimpleHTTP/0.6 Python/3.13.5",
+        "missing_security_headers": [
+          "Strict-Transport-Security",
+          "Content-Security-Policy",
+          "X-Frame-Options",
+          "X-Content-Type-Options",
+          "Referrer-Policy"
+        ],
+        "present_security_headers": {}
+      }
+    }
+  ],
+  "summary": {
+    "open_port_count": 1,
+    "http_services_found": 1
+  }
+}

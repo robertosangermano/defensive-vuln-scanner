@@ -1,0 +1,36 @@
+{
+  "target": "127.0.0.1",
+  "resolved_ip": "127.0.0.1",
+  "scanned_at": "2026-04-17T12:00:00+00:00",
+  "ports_scanned": [
+    8080
+  ],
+  "http_ports_checked": [
+    8080
+  ],
+  "open_ports": [
+    {
+      "port": 8080,
+      "state": "open",
+      "banner": "HTTP/1.0 200 OK",
+      "http": {
+        "url": "http://127.0.0.1:8080",
+        "reachable": true,
+        "status_code": 200,
+        "server": "SimpleHTTP/0.6 Python/3.11",
+        "missing_security_headers": [
+          "Strict-Transport-Security",
+          "Content-Security-Policy",
+          "X-Frame-Options",
+          "X-Content-Type-Options",
+          "Referrer-Policy"
+        ],
+        "present_security_headers": {}
+      }
+    }
+  ],
+  "summary": {
+    "open_port_count": 1,
+    "http_services_found": 1
+  }
+}
